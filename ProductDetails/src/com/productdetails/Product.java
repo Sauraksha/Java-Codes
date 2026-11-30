@@ -1,0 +1,7 @@
+package com.productdetails;
+
+public class Product {
+	int pid;
+	String pname;
+	Order order=new Order();
+}
